@@ -8,7 +8,7 @@ const links = {
 };
 
 const siteUrl = 'https://asakusa-hanamoto.vercel.app/';
-const officialName = '浅草 花本';
+const officialName = "浅草花本";
 const address = '〒111-0032 東京都台東区浅草2-7-14';
 const phone = '03-5811-1726';
 
@@ -68,7 +68,7 @@ const faqs = [
 const areasJp = ['初音小路','浅草2丁目','浅草','奥浅草','浅草寺','花やしき','ホッピー通り','西浅草','田原町','雷門','仲見世','台東区','上野','隅田川','東京都'];
 const intentsJp = ['居酒屋','もつ鍋','海鮮料理','まぐろ料理','しらす料理','夕食','飲み会','宴会','個室','テラス席','予約','電話予約','営業時間','アクセス','駅近'];
 const jpKeywords = [
-  '浅草 花本','浅草花本','花本 浅草','花本 初音小路','花本 居酒屋','花本 もつ鍋','花本 まぐろ','花本 海鮮','花本 予約','花本 電話番号','花本 営業時間','花本 定休日','花本 住所','花本 アクセス','花本 メニュー','花本 食べログ','花本 Instagram','花本 Googleマップ','浅草駅 花本','Hanamoto Asakusa',
+  "浅草花本",'浅草花本','花本 浅草','花本 初音小路','花本 居酒屋','花本 もつ鍋','花本 まぐろ','花本 海鮮','花本 予約','花本 電話番号','花本 営業時間','花本 定休日','花本 住所','花本 アクセス','花本 メニュー','花本 食べログ','花本 Instagram','花本 Googleマップ','浅草駅 花本','Hanamoto Asakusa',
   ...areasJp.flatMap((area) => intentsJp.map((intent) => `${area} ${intent}`)),
 ].slice(0, 220);
 
@@ -83,7 +83,7 @@ const restaurantLd = {
   '@context': 'https://schema.org',
   '@type': 'Restaurant',
   '@id': `${siteUrl}#restaurant`,
-  name: officialName,
+  name: "浅草花本",
   alternateName: ['浅草花本', '花本', 'Hanamoto Asakusa'],
   description: '東京都台東区浅草の初音小路飲食店街にある、もつ鍋、三崎直送まぐろ、湘南しらす料理を提供する居酒屋。',
   url: siteUrl,
@@ -135,9 +135,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(faqLd) }} />
 
       <header className="siteHeader">
-        <a className="brand" href="#top" aria-label="浅草 花本 トップへ">
-          <span>ASAKUSA</span>花本
-        </a>
+        <a className="brand google-store-brand" href="#top" aria-label="浅草 花本 トップへ">{"浅草花本"}</a>
         <nav aria-label="メインナビゲーション">
           <a href="#story">花本について</a>
           <a href="#menu">料理</a>
@@ -157,7 +155,7 @@ export default function Home() {
           </div>
           <div className="heroCopy">
             <p className="eyebrow">IZAKAYA · HATSUNE KOJI · ASAKUSA</p>
-            <h1><small>浅草</small>花本<small>ASAKUSA HANAMOTO</small></h1>
+            <h1 className="google-store-title">{"浅草花本"}</h1>
             <p className="roman">ASAKUSA HANAMOTO</p>
             <h2>路地の灯りと、<br />湯気の立つもつ鍋。</h2>
             <p>浅草寺と花やしきのほど近く、昭和の面影を残す初音小路飲食店街。浅草 花本は、もつ鍋と三崎直送まぐろ、湘南しらすを味わえる居酒屋です。</p>
@@ -185,7 +183,7 @@ export default function Home() {
             <p>看板料理は、自家製の出汁で仕立てるもつ鍋。三崎直送のまぐろや湘南しらすの料理、居酒屋の酒肴とともに、浅草の路地ならではの時間を楽しめます。</p>
             <div className="tags"><span>もつ鍋</span><span>三崎直送まぐろ</span><span>湘南しらす</span><span>初音小路</span></div>
           </div>
-        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="浅草 花本の料理・店内写真" width="1179" height="1152" loading="lazy" /><figcaption>浅草 花本</figcaption></figure>
+        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="浅草 花本の料理・店内写真" width="1179" height="1152" loading="lazy" /><figcaption>{"浅草花本"}</figcaption></figure>
 
         <section className="menu" id="menu">
           <div className="sectionIndex light"><span>02</span>FOOD &amp; DRINK</div>
@@ -213,8 +211,8 @@ export default function Home() {
 
         <section className="info" id="info">
           <div className="sectionIndex"><span>03</span>INFORMATION</div>
-          <div className="sectionTitle"><p>店舗基本情報</p><h2>浅草 花本</h2><span>ASAKUSA HANAMOTO</span></div>
-          <dl className="facts">
+          <div className="sectionTitle"><p>店舗基本情報</p><h2>{"浅草花本"}</h2><span>ASAKUSA HANAMOTO</span></div>
+          <dl className="facts"><div className="google-store-name-row"><dt>店名</dt><dd>{"浅草花本"}</dd></div>
             {facts.map(([key, value]) => (
               <div key={key}><dt>{key}</dt><dd>{key === '電話番号' ? <a href="tel:0358111726">{value}</a> : value}</dd></div>
             ))}
@@ -307,7 +305,7 @@ export default function Home() {
       </main>
 
       <footer>
-        <a className="brand footerBrand" href="#top"><span>ASAKUSA</span>花本</a>
+        <a className="brand footerBrand google-store-brand" href="#top">{"浅草花本"}</a>
         <p>〒111-0032 東京都台東区浅草2-7-14<br /><a href="tel:0358111726">03-5811-1726</a></p>
         <p>ASAKUSA HANAMOTO<br />HATSUNE KOJI · TOKYO</p>
       </footer>

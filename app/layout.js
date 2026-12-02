@@ -1,8 +1,9 @@
+import "./google-name.css";
 import './globals.css';
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || 'https://asakusa-hanamoto.vercel.app';
 
-export const metadata = {
+const originalMetadata = {
   metadataBase: new URL(siteUrl),
   title: '浅草 花本｜初音小路の居酒屋・もつ鍋・海鮮',
   description: '浅草 花本は、東京都台東区浅草2-7-14、初音小路飲食店街の居酒屋。もつ鍋、三崎直送まぐろ、湘南しらす、営業時間、予約、浅草駅からのアクセスをご案内します。',
@@ -33,3 +34,5 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
+export const metadata = {...originalMetadata, title:"浅草花本", openGraph:{...originalMetadata.openGraph,title:"浅草花本"},twitter:{...originalMetadata.twitter,title:"浅草花本"}};
