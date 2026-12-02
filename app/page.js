@@ -149,7 +149,7 @@ export default function Home() {
       </header>
 
       <main id="top">
-        <section className="hero">
+        <section className="hero refreshHero"><img className="refreshHeroPhoto" src="/images/refresh-hero.jpg" alt="浅草 花本の店舗写真" width="1179" height="1146" fetchPriority="high" />
           <div className="heroLantern" aria-hidden="true">
             <span>浅草</span>
             <strong>花本</strong>
@@ -157,7 +157,7 @@ export default function Home() {
           </div>
           <div className="heroCopy">
             <p className="eyebrow">IZAKAYA · HATSUNE KOJI · ASAKUSA</p>
-            <h1><small>浅草</small>花本</h1>
+            <h1><small>浅草</small>花本<small>ASAKUSA HANAMOTO</small></h1>
             <p className="roman">ASAKUSA HANAMOTO</p>
             <h2>路地の灯りと、<br />湯気の立つもつ鍋。</h2>
             <p>浅草寺と花やしきのほど近く、昭和の面影を残す初音小路飲食店街。浅草 花本は、もつ鍋と三崎直送まぐろ、湘南しらすを味わえる居酒屋です。</p>
@@ -185,7 +185,7 @@ export default function Home() {
             <p>看板料理は、自家製の出汁で仕立てるもつ鍋。三崎直送のまぐろや湘南しらすの料理、居酒屋の酒肴とともに、浅草の路地ならではの時間を楽しめます。</p>
             <div className="tags"><span>もつ鍋</span><span>三崎直送まぐろ</span><span>湘南しらす</span><span>初音小路</span></div>
           </div>
-        </section>
+        </section><figure className="refreshPhotoBand"><img src="/images/refresh-detail.jpg" alt="浅草 花本の料理・店内写真" width="1179" height="1152" loading="lazy" /><figcaption>浅草 花本</figcaption></figure>
 
         <section className="menu" id="menu">
           <div className="sectionIndex light"><span>02</span>FOOD &amp; DRINK</div>
@@ -247,19 +247,6 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="faq" id="faq">
-          <div className="sectionIndex"><span>05</span>FAQ</div>
-          <h2>よくあるご質問</h2>
-          <div className="faqList">
-            {faqs.map(([question, answer], index) => (
-              <details key={question} open={index === 0}>
-                <summary>{question}</summary>
-                <p>{answer}</p>
-              </details>
-            ))}
-          </div>
-        </section>
-
         <section className="english" id="english" lang="en">
           <div className="sectionIndex light"><span>06</span>ENGLISH GUIDE</div>
           <div className="englishGrid">
@@ -279,6 +266,19 @@ export default function Home() {
               <div><dt>RESERVATIONS</dt><dd><External href={links.reserve}>Book through Tabelog</External><br />Call <a href="tel:0358111726">{phone}</a></dd></div>
               <div><dt>MAP</dt><dd><External href={links.map}>Open Google Maps</External></dd></div>
             </dl>
+          </div>
+        </section>
+
+        <section className="faq" id="faq">
+          <div className="sectionIndex"><span>05</span>FAQ</div>
+          <h2>よくあるご質問</h2>
+          <div className="faqList">
+            {faqs.map(([question, answer], index) => (
+              <details key={question} open={index === 0}>
+                <summary>{question}</summary>
+                <p>{answer}</p>
+              </details>
+            ))}
           </div>
         </section>
 
